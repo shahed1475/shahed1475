@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2dd4bf&height=200&section=header&text=Abdullah%20Al%20Fahad&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20automation%20%C2%B7%20Full-stack%20%C2%B7%20Founder%20of%20PopupGenix&descSize=18&descAlignY=58" alt="Abdullah Al Fahad, AI automation, full-stack, founder of PopupGenix" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=640&height=40&lines=AI+automation+engineer;Python+%2B+TypeScript+full-stack+builder;Founder+of+PopupGenix;Open+to+full-time+roles+and+freelance+work" alt="Typing animation: AI automation engineer, Python and TypeScript full-stack builder, founder of PopupGenix, open to full-time roles and freelance work" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=640&height=40&lines=AI+automation+engineer;Python+%2B+TypeScript+full-stack+builder;Founder+of+PopupGenix;Building+in+public,+product+repos+are+open" alt="Typing animation: AI automation engineer, Python and TypeScript full-stack builder, founder of PopupGenix, building in public, product repos are open" />
 
 <br/>
 
@@ -18,7 +18,7 @@ I build AI automation pipelines, lead-generation systems and full-stack web plat
 
 **Now:** Founder and CEO at [PopupGenix](https://shahed1475.github.io/Portfolio/) since March 2024, building custom software, AI sales agents and automation for businesses.
 
-**Open to:** full-time roles and freelance projects in automation, AI tooling and web development.
+**Open to:** freelance and project work in automation, AI tooling and web development.
 
 ## Tech stack
 
